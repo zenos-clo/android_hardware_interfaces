@@ -35,6 +35,9 @@ aidl_interface {
         cpp: {
             enabled: true,
         },
+        rust: {
+            enabled: true,
+        },
     },
     host_supported: true,
     versions_with_info: [
